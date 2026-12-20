@@ -1,7 +1,6 @@
 <?php
 
+use App\Http\Controllers\Customer;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [Customer\HomeController::class, 'index'])->name('home');
