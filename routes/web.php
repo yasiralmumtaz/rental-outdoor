@@ -4,9 +4,7 @@ use App\Http\Controllers\Admin;
 use App\Http\Controllers\Customer;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [Customer\HomeController::class, 'index'])->name('home');
 
 Route::middleware('auth')->group(function () {
     Route::get('/cart', [Customer\CartController::class, 'index'])->name('cart.index');
