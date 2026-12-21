@@ -22,3 +22,9 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Lokal
+OUTDOOR_MASTER_PROMPT.md
+.env.*
+!.env.example
+*.sqlite*
